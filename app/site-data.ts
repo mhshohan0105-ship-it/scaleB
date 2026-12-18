@@ -65,6 +65,15 @@ export const services = [
 
 export const projects: { title: string; category: string; type: string; description: string; image?: string; accent: string; url?: string; page?: string; status?: string }[] = [
   {
+    title: "Jihan Mart",
+    category: "Ecommerce",
+    type: "Ecommerce · Website",
+    description: "An online store for kitchen and home storage, with cash on delivery across Bangladesh.",
+    image: "/work/jihanmart.jpg",
+    accent: "amber",
+    url: "https://jihanmartbd.com/",
+  },
+  {
     title: "TripBook",
     category: "Travel",
     type: "Travel booking · Website",
@@ -127,12 +136,12 @@ export const engagementModels = [
 ];
 
 export const processSteps = [
-  { title: "Discovery", description: "Workshops to understand your goals, users and constraints." },
-  { title: "Design", description: "User flows, interface design and clickable prototypes you can test." },
-  { title: "Development", description: "Focused sprints with weekly demos and transparent progress." },
-  { title: "Quality", description: "Manual and automated testing for a stable and secure release." },
-  { title: "Launch", description: "Smooth deployment, monitoring and app store submission." },
-  { title: "Growth", description: "Support, improvements and marketing as your product grows." },
+  { title: "Discovery", description: "Workshops to understand your goals, users and constraints.", detail: "We start with workshops to understand your goals, your users and your constraints, so the plan fits the business and not the other way round.", points: ["Goals and user research", "Scope and priorities", "Clear estimate"], gets: ["Project brief", "Feature list", "Timeline and quote"] },
+  { title: "Design", description: "User flows, interface design and clickable prototypes you can test.", detail: "We map user flows and design every screen, then turn them into clickable prototypes you can try before a single line of code is written.", points: ["User flows", "Interface design", "Clickable prototype"], gets: ["Design files", "Prototype link", "Style guide"] },
+  { title: "Development", description: "Focused sprints with weekly demos and transparent progress.", detail: "We build in focused sprints. Every week you see a demo of working software, so you can steer early and never wait for a surprise at the end.", points: ["Weekly demos", "Open progress", "Source code you own"], gets: ["Working builds", "Demo every week", "Progress updates"] },
+  { title: "Quality", description: "Manual and automated testing for a stable and secure release.", detail: "Manual and automated testing on real devices and browsers, so the release is stable, secure and accessible from day one.", points: ["Manual testing", "Automated checks", "Security review"], gets: ["Test report", "Fixed issues", "Release candidate"] },
+  { title: "Launch", description: "Smooth deployment, monitoring and app store submission.", detail: "We deploy, monitor and handle app store submission, so launch day is calm and your product goes live without drama.", points: ["Deployment", "Monitoring", "Store submission"], gets: ["Live product", "Handover", "Launch checklist"] },
+  { title: "Growth", description: "Support, improvements and marketing as your product grows.", detail: "After launch we stay on for support, improvements and marketing, so the product keeps getting better as your business grows.", points: ["Support", "New features", "Marketing"], gets: ["Monthly updates", "Care plan", "Growth reports"] },
 ];
 
 export const values = [
