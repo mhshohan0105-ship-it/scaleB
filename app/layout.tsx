@@ -5,7 +5,9 @@ import SiteFooter from "./components/site-footer";
 import SiteHeader from "./components/site-header";
 import ScrollReveal from "./components/scroll-reveal";
 import IntroLoader from "./components/intro-loader";
-import { office, services, siteUrl, socials } from "./site-data";
+import ThreadScene from "./components/thread-scene";
+import WhatsAppFloat from "./components/whatsapp-float";
+import { gaId, office, services, siteUrl, socials } from "./site-data";
 
 const description = "ScaleB is a software, web and mobile app development company in Banani, Dhaka. We design, build and grow custom software, websites, apps and AI solutions for ambitious teams.";
 
@@ -81,11 +83,20 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         {/* Applies the saved theme before first paint so light mode never flashes dark. */}
         <Script id="theme-init" strategy="beforeInteractive">{`try{if(localStorage.getItem("scaleb-theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}`}</Script>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }} />
+        <ThreadScene />
         <IntroLoader />
         <SiteHeader />
         {children}
         <SiteFooter />
+        <WhatsAppFloat />
         <ScrollReveal />
+        {gaId && (
+          <>
+            {/* Google Analytics 4: counts visitors, pages and where they came from. */}
+            <Script src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`} strategy="afterInteractive" />
+            <Script id="ga-init" strategy="afterInteractive">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","${gaId}");`}</Script>
+          </>
+        )}
       </body>
     </html>
   );

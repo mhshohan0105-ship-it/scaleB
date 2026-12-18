@@ -5,7 +5,7 @@ import { useEffect, useRef } from "react";
 // Background colour and light colour moods, blended as the page scrolls.
 const moods: [number, number][] = [[0x050302, 0xffa83a], [0x060403, 0xffb347], [0x08050a, 0xffc066], [0x05070a, 0xd8dfe8], [0x0b0603, 0xff8a1f], [0x140703, 0xff7a18]];
 
-// The amber thread background on the home page: the camera flies along it as the page scrolls.
+// The amber thread background behind every page: the camera flies along it as the page scrolls.
 export default function ThreadScene() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
 

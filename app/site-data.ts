@@ -20,6 +20,9 @@ export const socials = [
   { label: "Facebook", href: "https://www.facebook.com/scalebbd/" },
 ];
 
+// Google Analytics 4 Measurement ID (looks like G-XXXXXXXXXX). Leave empty to turn tracking off.
+export const gaId = "";
+
 export const services = [
   {
     title: "Custom software",
@@ -63,6 +66,58 @@ export const services = [
   },
 ];
 
+// Longer write up for each service on the services page, in the same order as `services`.
+export const serviceDetails = [
+  {
+    slug: "custom-software",
+    summary: "Off the shelf tools make you work their way. We build software around how your business really runs, from internal dashboards to full platforms your customers use every day.",
+    includes: ["ERP, CRM and inventory systems", "Admin panels and dashboards", "Booking, billing and accounting tools", "Integrations with the tools you already use", "Ongoing support and new features"],
+    outcomes: ["Software that fits your process", "Less manual work and fewer mistakes", "Source code you own"],
+  },
+  {
+    slug: "product-design",
+    summary: "Before anything is built we make sure it is the right thing to build. We talk to your users, map the journey and design screens people understand the first time.",
+    includes: ["Discovery workshops", "User research and interviews", "User flows and wireframes", "UI design and design systems", "Clickable prototypes"],
+    outcomes: ["A clear plan before development", "Designs tested with real users", "A design system your team can reuse"],
+  },
+  {
+    slug: "web-and-mobile-apps",
+    summary: "Fast websites, web apps and mobile apps that look sharp on every screen. We build with modern frameworks so your product loads quickly, ranks well and is easy to grow.",
+    includes: ["Company websites and landing pages", "Web apps and SaaS products", "iOS and Android apps", "Ecommerce stores", "Speed and SEO setup"],
+    outcomes: ["Quick loading on phone and desktop", "A product that is easy to update", "Launch support on day one"],
+  },
+  {
+    slug: "cloud-and-platforms",
+    summary: "We set up hosting, servers and deployments so your product stays online and grows without surprises. Already running something? We can move it to a better home.",
+    includes: ["Cloud hosting setup", "Automatic deploys and backups", "Server monitoring and alerts", "Moving old systems to the cloud", "Performance and cost tuning"],
+    outcomes: ["Fewer outages", "Safe and regular backups", "Hosting costs that make sense"],
+  },
+  {
+    slug: "ai-and-automation",
+    summary: "AI is useful when it saves real time. We find the repetitive work in your business and automate it, from chat assistants to reports that write themselves.",
+    includes: ["Chat assistants for your website or team", "Document and data extraction", "Automated reports and alerts", "Workflow automation between apps", "Custom AI features inside your product"],
+    outcomes: ["Hours saved every week", "Faster replies to customers", "Practical AI that earns its place"],
+  },
+  {
+    slug: "quality-and-security",
+    summary: "Every release is tested before it reaches your users. We check how it works, how it feels on different devices and how well it keeps data safe.",
+    includes: ["Manual and automated testing", "Device and browser checks", "Accessibility reviews", "Security checks and fixes", "Speed and load testing"],
+    outcomes: ["Fewer bugs after launch", "A product everyone can use", "Customer data kept safe"],
+  },
+  {
+    slug: "digital-marketing",
+    summary: "A great product still needs people to find it. We plan and run campaigns that bring the right visitors and turn them into customers.",
+    includes: ["Search engine optimisation", "Social media management", "Facebook and Google ads", "Email campaigns", "Monthly reports in plain language"],
+    outcomes: ["More of the right visitors", "Clear numbers on what works", "Steady growth month by month"],
+  },
+  {
+    slug: "content-creation",
+    summary: "Words, pictures and videos that explain what you do and why it matters. We create content that fits your brand and keeps people coming back.",
+    includes: ["Website and product copy", "Blog posts and articles", "Graphic design for social media", "Product and promo videos", "Brand guidelines"],
+    outcomes: ["A consistent brand voice", "Content ready for every channel", "More engagement from your audience"],
+  },
+];
+
 export const projects: { title: string; category: string; type: string; description: string; image?: string; accent: string; url?: string; page?: string; status?: string }[] = [
   {
     title: "Jihan Mart",
@@ -94,10 +149,10 @@ export const projects: { title: string; category: string; type: string; descript
 ];
 
 export const stats = [
-  { value: "Strategy", label: "Start with the right question" },
-  { value: "Design", label: "Make the experience clear" },
-  { value: "Engineering", label: "Build it to work well" },
-  { value: "Growth", label: "Keep making it better" },
+  { value: "Strategy", label: "Start with the right question", detail: "Workshops, research and a clear plan before anything is built." },
+  { value: "Design", label: "Make the experience clear", detail: "Flows and screens people understand the first time." },
+  { value: "Engineering", label: "Build it to work well", detail: "Fast, secure software built with modern tools." },
+  { value: "Growth", label: "Keep making it better", detail: "Marketing, data and steady improvements after launch." },
 ];
 
 export const technologies = [

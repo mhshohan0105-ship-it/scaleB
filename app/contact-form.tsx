@@ -4,6 +4,8 @@ import { useState, type FormEvent } from "react";
 import { ArrowUpRight, Check, LoaderCircle } from "lucide-react";
 import { sendForm } from "./send-form";
 
+const serviceChoices = ["Website", "Web app or SaaS", "Mobile app", "Ecommerce", "Custom software", "AI or automation", "Marketing", "Something else"];
+
 export default function ContactForm() {
   const [status, setStatus] = useState<"idle" | "sending" | "sent">("idle");
   const [error, setError] = useState("");
@@ -35,8 +37,13 @@ export default function ContactForm() {
         <label>Your name<input autoComplete="name" name="name" placeholder="Alex Morgan" required /></label>
         <label>Work email<input autoComplete="email" name="email" placeholder="alex@company.com" required type="email" /></label>
       </div>
-      <label>Phone (optional)<input autoComplete="tel" name="phone" placeholder="+880 1XXX XXXXXX" type="tel" /></label>
-      <label>What are you looking to build?<select defaultValue="" name="service" required><option disabled value="">Choose a service</option><option>Custom software</option><option>Product design & strategy</option><option>Web or mobile app</option><option>Cloud, AI or automation</option><option>Something else</option></select></label>
+      <label>Phone or WhatsApp (optional)<input autoComplete="tel" name="phone" placeholder="+880 1XXX XXXXXX" type="tel" /></label>
+      <fieldset className="service-chips">
+        <legend>What do you need?</legend>
+        {serviceChoices.map((choice, index) => (
+          <label className="service-chip" key={choice}><input defaultChecked={index === 0} name="service" required type="radio" value={choice} /><span>{choice}</span></label>
+        ))}
+      </fieldset>
       <label>A little about your project<textarea name="message" placeholder="The idea, the challenge, the opportunity..." required rows={3} /></label>
       {/* Hidden from people; bots that fill it are ignored by the mailer. */}
       <input aria-hidden="true" autoComplete="off" className="form-trap" name="website" tabIndex={-1} />

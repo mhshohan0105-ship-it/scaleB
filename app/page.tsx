@@ -7,7 +7,6 @@ import HomeDots from "./components/home-dots";
 import ProcessStepper from "./components/process-stepper";
 import ProjectCover from "./components/project-cover";
 import ServiceOrbit from "./components/service-orbit";
-import ThreadScene from "./components/thread-scene";
 import { faqs, office, projects } from "./site-data";
 
 export const metadata: Metadata = {
@@ -22,7 +21,6 @@ function Tag({ n, label }: { n: string; label: string }) {
 export default function Home() {
   return (
     <main className="x-home">
-      <ThreadScene />
       <HomeDots />
 
       <section className="x-hero section-wrap" id="home">

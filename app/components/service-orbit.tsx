@@ -3,10 +3,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { ArrowUpRight, Clapperboard, Cloud, CodeXml, Cpu, Megaphone, PenTool, ShieldCheck, Smartphone } from "lucide-react";
-import { services } from "../site-data";
-
-const icons = [CodeXml, PenTool, Smartphone, Cloud, Cpu, ShieldCheck, Megaphone, Clapperboard];
+import { ArrowUpRight, CodeXml } from "lucide-react";
+import { serviceDetails, services } from "../site-data";
+import { serviceIcons as icons } from "./service-icons";
 const short = ["Custom software", "Product design", "Web and mobile", "Cloud", "AI and automation", "Quality and security", "Marketing", "Content"];
 const total = String(services.length).padStart(2, "0");
 const radius = 40;
@@ -33,7 +32,7 @@ function threadPath(index: number) {
   return `M50 50 C${f(c1)} ${f(c2)} ${f(m)} S${f(c3)} ${f(t)}`;
 }
 
-export default function ServiceOrbit() {
+export default function ServiceOrbit({ linkBase = "/services/" }: { linkBase?: string }) {
   const [active, setActive] = useState(0);
   const [touched, setTouched] = useState(false);
 
@@ -106,7 +105,7 @@ export default function ServiceOrbit() {
               <button type="button" key={item.title} className={index === active ? "is-on" : ""} aria-label={`Show ${short[index]}`} onClick={() => pick(index)}></button>
             ))}
           </div>
-          <Link className="button button-accent" href="/services">Explore <ArrowUpRight size={16} /></Link>
+          <Link className="button button-accent" href={`${linkBase}#${serviceDetails[active]?.slug ?? ""}`}>Explore <ArrowUpRight size={16} /></Link>
         </div>
       </div>
     </div>
