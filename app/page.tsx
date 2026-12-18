@@ -6,8 +6,9 @@ import CostEstimator from "./components/cost-estimator";
 import HomeDots from "./components/home-dots";
 import ProcessStepper from "./components/process-stepper";
 import ProjectCover from "./components/project-cover";
+import ServiceOrbit from "./components/service-orbit";
 import ThreadScene from "./components/thread-scene";
-import { faqs, office, projects, services } from "./site-data";
+import { faqs, office, projects } from "./site-data";
 
 export const metadata: Metadata = {
   title: { absolute: "ScaleB | Software, Web & App Development Company in Dhaka" },
@@ -44,16 +45,9 @@ export default function Home() {
       <section className="section-wrap x-block" id="services">
         <div className="x-head">
           <div><Tag n="01" label="Services" /><h2>What we do</h2></div>
-          <p>Pick one piece or hand us the whole thread. Every service is run by the same senior team.</p>
+          <p>Every service orbits one senior team. Pick a planet to read about it.</p>
         </div>
-        <div className="x-services">
-          {services.map((service, index) => (
-            <Link className="x-glass x-svc" href="/services" key={service.title}>
-              <span className="x-num">0{index + 1}</span>
-              <div><h3>{service.title.replace(" & ", " and ")}</h3><p>{service.description}</p></div>
-            </Link>
-          ))}
-        </div>
+        <ServiceOrbit />
       </section>
 
       <div className="x-gap"><p>Real products. <span>Real customers.</span></p></div>
