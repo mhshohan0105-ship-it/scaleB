@@ -71,7 +71,10 @@ export default function PharmaPage() {
   return (
     <main className="module-page pharma-page">
       <section className="module-hero section-wrap">
-        <p className="eyebrow pill hero-intro">ScaleB Pharma</p>
+        <div className="pharma-logo hero-intro">
+          <Image className="theme-dark-only" src="/work/scaleb-pharma-logo-light-ink.png" alt="ScaleB Pharma" width={632} height={404} priority />
+          <Image className="theme-light-only" src="/work/scaleb-pharma-logo-dark-ink.png" alt="ScaleB Pharma" width={632} height={404} />
+        </div>
         <h1><span className="hero-line"><span>Run your pharmacy from one screen.</span></span></h1>
         <p className="module-description hero-intro">{description}</p>
         <div className="hero-actions insider-actions hero-intro">
