@@ -42,10 +42,10 @@ const features = [
 ];
 
 const screens = [
-  { src: "/work/pharma/pos.jpg", title: "Point of sale", text: "Cart, customer loyalty and five ways to pay." },
-  { src: "/work/pharma/customers.jpg", title: "Customers and due", text: "Collect dues and see each customer's points and history." },
-  { src: "/work/pharma/inventory.jpg", title: "Inventory", text: "Batch wise stock with expiry dates and stock value." },
-  { src: "/work/pharma/reports.jpg", title: "Reports", text: "Profit and loss and money received by method." },
+  { src: "/work/pharma/pos-2.jpg", title: "Point of sale", text: "Cart, customer loyalty and five ways to pay." },
+  { src: "/work/pharma/customers-2.jpg", title: "Customers and due", text: "Collect dues and see each customer's points and history." },
+  { src: "/work/pharma/inventory-2.jpg", title: "Inventory", text: "Batch wise stock with expiry dates and stock value." },
+  { src: "/work/pharma/reports-2.jpg", title: "Reports", text: "Profit and loss and money received by method." },
 ];
 
 const plans = [
@@ -85,7 +85,7 @@ export default function PharmaPage() {
       </section>
 
       <section className="section-wrap pharma-hero-shot">
-        <Image src="/work/pharma/dashboard.jpg" alt="ScaleB Pharma dashboard with sales, profit, dues, expiring medicines and top sellers" width={1600} height={1000} priority sizes="(max-width: 1200px) 100vw, 1200px" />
+        <Image src="/work/pharma/dashboard-2.jpg" alt="ScaleB Pharma dashboard with sales, profit, dues, expiring medicines and top sellers" width={1600} height={1000} priority sizes="(max-width: 1200px) 100vw, 1200px" />
       </section>
 
       <section className="section-wrap home-section">
@@ -131,7 +131,7 @@ export default function PharmaPage() {
           ))}
         </div>
         <figure className="insider-shot pharma-wide-shot">
-          <Image src="/work/pharma/medicines.jpg" alt="ScaleB Pharma medicine list with generics, prices and stock" width={1600} height={1000} sizes="(max-width: 1200px) 100vw, 1200px" />
+          <Image src="/work/pharma/medicines-2.jpg" alt="ScaleB Pharma medicine list with generics, prices and stock" width={1600} height={1000} sizes="(max-width: 1200px) 100vw, 1200px" />
           <figcaption><strong>26,000+ medicines</strong> Brand, generic, company and price for medicines sold in Bangladesh, ready on day one.</figcaption>
         </figure>
       </section>

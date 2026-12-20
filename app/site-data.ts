@@ -151,7 +151,7 @@ export const projects: { title: string; category: string; type: string; descript
     category: "Our products",
     type: "Our product · Web app",
     description: "Pharmacy management software for Bangladesh. Sales, stock, expiry, dues and accounts in one app.",
-    image: "/work/pharma-cover.jpg",
+    image: "/work/pharma-cover-2.jpg",
     accent: "amber",
     page: "/work/pharma/",
   },
