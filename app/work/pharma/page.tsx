@@ -63,7 +63,7 @@ const questions = [
   { question: "Can I see it before deciding?", answer: "Yes. Open the live demo, no sign up needed. It has sample data and resets every night. You can also send the form below and we will walk you through it." },
 ];
 
-const demoLink = "https://scaleb-demo.vercel.app/";
+const demoLink = "https://pharma-demo.scalebbd.com/";
 
 const whatsappLink = `${office.whatsappHref}?text=${encodeURIComponent("Hi ScaleB, I would like a demo of ScaleB Pharma.")}`;
 
