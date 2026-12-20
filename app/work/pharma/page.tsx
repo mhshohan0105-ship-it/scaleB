@@ -60,8 +60,10 @@ const questions = [
   { question: "Do I have to type in all my medicines?", answer: "No. More than 26,000 Bangladesh medicines are already loaded. You can also import your own list from Excel or CSV." },
   { question: "How much does it cost?", answer: "৳2,000 a month or ৳20,000 a year for one branch. Each extra branch adds ৳500 a month." },
   { question: "Can my staff use it with limited access?", answer: "Yes. Owner, manager, cashier and purchaser roles decide what each person can see and do." },
-  { question: "Can I see it before deciding?", answer: "Yes. Send the form below or message us on WhatsApp and we will show you the app with sample data." },
+  { question: "Can I see it before deciding?", answer: "Yes. Open the live demo, no sign up needed. It has sample data and resets every night. You can also send the form below and we will walk you through it." },
 ];
+
+const demoLink = "https://scaleb-demo.vercel.app/";
 
 const whatsappLink = `${office.whatsappHref}?text=${encodeURIComponent("Hi ScaleB, I would like a demo of ScaleB Pharma.")}`;
 
@@ -74,6 +76,7 @@ export default function PharmaPage() {
         <p className="module-description hero-intro">{description}</p>
         <div className="hero-actions insider-actions hero-intro">
           <a className="button button-accent" href="#demo">Book a demo <ArrowUpRight size={17} /></a>
+          <a className="button button-ghost" href={demoLink} target="_blank" rel="noopener noreferrer">Try the demo <ArrowUpRight size={17} /></a>
           <a className="button button-ghost" href="#pricing">See pricing</a>
         </div>
       </section>
@@ -162,7 +165,10 @@ export default function PharmaPage() {
           <p className="eyebrow">Book a demo</p>
           <h2>See it with <span>your own pharmacy.</span></h2>
           <p>Tell us a little about your pharmacy. We will call you and walk you through ScaleB Pharma in person.</p>
-          <a className="button button-ghost" href={whatsappLink} rel="noopener noreferrer" target="_blank"><MessageCircle size={17} /> Chat on WhatsApp</a>
+          <div className="hero-actions">
+            <a className="button button-accent" href={demoLink} rel="noopener noreferrer" target="_blank">Try the demo <ArrowUpRight size={17} /></a>
+            <a className="button button-ghost" href={whatsappLink} rel="noopener noreferrer" target="_blank"><MessageCircle size={17} /> Chat on WhatsApp</a>
+          </div>
         </div>
         <DemoForm product="ScaleB Pharma" businessLabel="Pharmacy name" toolPlaceholder="Khata, Excel, other software..." />
       </section>
