@@ -146,6 +146,15 @@ export const projects: { title: string; category: string; type: string; descript
     accent: "amber",
     page: "/work/insider/",
   },
+  {
+    title: "ScaleB Pharma",
+    category: "Our products",
+    type: "Our product · Web app",
+    description: "Pharmacy management software for Bangladesh. Sales, stock, expiry, dues and accounts in one app.",
+    image: "/work/pharma-cover.jpg",
+    accent: "amber",
+    page: "/work/pharma/",
+  },
 ];
 
 export const stats = [

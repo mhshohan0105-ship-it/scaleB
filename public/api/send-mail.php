@@ -73,11 +73,15 @@ $agency = oneLine(field('agency', 160));
 $city = oneLine(field('city', 80));
 $staff = oneLine(field('staff', 40));
 $currentTool = oneLine(field('current_tool', 160));
+$product = oneLine(field('product', 40));
+if (!in_array($product, ['ScaleB Insider', 'ScaleB Pharma'], true)) {
+    $product = 'ScaleB Insider';
+}
 
 if ($form === 'demo') {
     // Demo requests are followed up by phone, so email is optional here.
     if ($name === '' || $agency === '' || $city === '' || preg_match_all('/\d/', $phone) < 7) {
-        reply(422, ['ok' => false, 'error' => 'Please enter your name, agency name, city and a valid mobile number.']);
+        reply(422, ['ok' => false, 'error' => 'Please enter your name, business name, city and a valid mobile number.']);
     }
     if ($email !== '' && !filter_var($email, FILTER_VALIDATE_EMAIL)) {
         reply(422, ['ok' => false, 'error' => 'Please enter a valid email or leave it empty.']);
@@ -93,8 +97,8 @@ if ($form === 'estimate') {
     $subject = "New estimate request from {$name}";
     $formTitle = 'Project cost estimator request';
 } elseif ($form === 'demo') {
-    $subject = "New ScaleB Insider demo request from {$name} ({$agency})";
-    $formTitle = 'ScaleB Insider demo request';
+    $subject = "New {$product} demo request from {$name} ({$agency})";
+    $formTitle = "{$product} demo request";
 } else {
     $subject = "New enquiry from {$name}" . ($service !== '' ? " ({$service})" : '');
     $formTitle = 'Contact form message';
@@ -105,7 +109,7 @@ $lines = [
     str_repeat('-', 40),
     "Name:    {$name}",
 ];
-if ($agency !== '') $lines[] = "Agency:  {$agency}";
+if ($agency !== '') $lines[] = "Business: {$agency}";
 if ($city !== '') $lines[] = "City:    {$city}";
 if ($email !== '') $lines[] = "Email:   {$email}";
 if ($phone !== '') $lines[] = "Phone:   {$phone}";

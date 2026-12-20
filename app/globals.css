@@ -1016,3 +1016,18 @@ body:not(:has(.x-home)) .thread-canvas.is-ready { opacity: .55; }
   .pfan { grid-template-columns: 1fr; }
   .pcard, .pcard:nth-child(n) { min-height: 0; }
 }
+
+/* ScaleB Pharma product page. */
+.pharma-hero-shot { margin-top: -10px; }
+.pharma-hero-shot img { display: block; width: 100%; height: auto; border-radius: 22px; box-shadow: 0 50px 120px #000a, 0 0 0 1px #f2a92233; }
+.pharma-features { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.pharma-wide-shot { margin-top: 18px; }
+.pharma-pricing .model-card h3 { font-size: 40px; letter-spacing: -1.2px; }
+.pharma-pricing .model-card h3 small { font-size: 14px; font-weight: 500; letter-spacing: 0; color: var(--muted); }
+.pharma-pricing .model-card p { margin-bottom: 16px; }
+@media (max-width: 1200px) { .pharma-features { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 1000px) { .pharma-features { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) { .pharma-features { grid-template-columns: 1fr; } }
+
+/* Home work list: two projects per row. */
+.x-work { grid-template-columns: repeat(2, 1fr); }

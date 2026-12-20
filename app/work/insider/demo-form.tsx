@@ -4,7 +4,9 @@ import { useState, type FormEvent } from "react";
 import { ArrowUpRight, Check, LoaderCircle } from "lucide-react";
 import { sendForm } from "../../send-form";
 
-export default function DemoForm() {
+type DemoFormProps = { product?: string; businessLabel?: string; toolPlaceholder?: string };
+
+export default function DemoForm({ product = "ScaleB Insider", businessLabel = "Agency name", toolPlaceholder = "Excel, paper books, other software..." }: DemoFormProps) {
   const [status, setStatus] = useState<"idle" | "sending" | "sent">("idle");
   const [error, setError] = useState("");
   const [started] = useState(() => String(Date.now()));
@@ -15,7 +17,7 @@ export default function DemoForm() {
     setStatus("sending");
     setError("");
     try {
-      await sendForm({ ...data, form: "demo", started });
+      await sendForm({ ...data, form: "demo", product, started });
       setStatus("sent");
     } catch (sendError) {
       setError((sendError as Error).message);
@@ -31,7 +33,7 @@ export default function DemoForm() {
     <form className="contact-form" onSubmit={handleSubmit}>
       <div className="form-row">
         <label>Your name<input autoComplete="name" name="name" required /></label>
-        <label>Agency name<input autoComplete="organization" name="agency" required /></label>
+        <label>{businessLabel}<input autoComplete="organization" name="agency" required /></label>
       </div>
       <div className="form-row">
         <label>Mobile or WhatsApp<input autoComplete="tel" name="phone" placeholder="+880 1XXX XXXXXX" required type="tel" /></label>
@@ -41,7 +43,7 @@ export default function DemoForm() {
         <label>Email (optional)<input autoComplete="email" name="email" type="email" /></label>
         <label>Number of staff (optional)<select defaultValue="" name="staff"><option value="">Choose one</option><option>1 to 5</option><option>6 to 15</option><option>16 or more</option></select></label>
       </div>
-      <label>What do you use now? (optional)<input name="current_tool" placeholder="Excel, paper books, other software..." /></label>
+      <label>What do you use now? (optional)<input name="current_tool" placeholder={toolPlaceholder} /></label>
       <label>Message (optional)<textarea name="message" rows={3} /></label>
       {/* Hidden from people; bots that fill it are ignored by the mailer. */}
       <input aria-hidden="true" autoComplete="off" className="form-trap" name="website" tabIndex={-1} />
