@@ -1029,8 +1029,15 @@ body:not(:has(.x-home)) .thread-canvas.is-ready { opacity: .55; }
 @media (max-width: 1000px) { .pharma-features { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 720px) { .pharma-features { grid-template-columns: 1fr; } }
 
-/* Home work list: two projects per row. */
-.x-work { grid-template-columns: repeat(2, 1fr); }
+/* Home work list: two projects per row. With an odd number, the first one takes a full row. */
+@media (min-width: 901px) {
+  .x-work { grid-template-columns: repeat(2, 1fr); }
+  .x-wcard:first-child:nth-last-child(odd) { grid-column: 1 / -1; display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; }
+  .x-wcard:first-child:nth-last-child(odd) .x-wimg { aspect-ratio: 16 / 10; border-bottom: 0; border-right: 1px solid var(--line); }
+  .x-wcard:first-child:nth-last-child(odd) .x-wtxt { padding: 32px 40px; }
+  .x-wcard:first-child:nth-last-child(odd) h3 { font-size: 34px; }
+  .x-wcard:first-child:nth-last-child(odd) p { font-size: 16px; }
+}
 
 .pharma-logo { display: flex; justify-content: center; margin: 0 auto 28px; }
 .pharma-logo img { width: clamp(150px, 22vw, 220px); height: auto; }

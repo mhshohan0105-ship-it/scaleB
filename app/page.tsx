@@ -60,7 +60,7 @@ export default function Home() {
             <Link className="x-glass x-wcard" href={project.url ?? project.page ?? "/work"} key={project.title} {...(project.url && { target: "_blank", rel: "noopener noreferrer" })}>
               <div className="x-wimg">
                 {project.image
-                  ? <Image src={project.image} alt={project.title} width={1200} height={900} sizes="(max-width: 1000px) 100vw, 400px" />
+                  ? <Image src={project.image} alt={project.title} width={1200} height={900} sizes="(max-width: 900px) 100vw, 720px" />
                   : <ProjectCover title={project.title} status={project.status} />}
               </div>
               <div className="x-wtxt">

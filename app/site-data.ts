@@ -120,6 +120,15 @@ export const serviceDetails = [
 
 export const projects: { title: string; category: string; type: string; description: string; image?: string; accent: string; url?: string; page?: string; status?: string }[] = [
   {
+    title: "Easy Fly",
+    category: "Travel",
+    type: "Travel agency · Website",
+    description: "A travel agency website for Umrah, visas, air tickets and tours. It works in English and Bangla with a simple admin panel.",
+    image: "/work/easyfly.jpg",
+    accent: "amber",
+    url: "https://easyflybd.com/",
+  },
+  {
     title: "Jihan Mart",
     category: "Ecommerce",
     type: "Ecommerce · Website",
